@@ -1,4 +1,4 @@
-// Chapter 8 - Q1
+/* Chapter 8 - Q1
 var char = prompt("Enter a character");
 if (char == "a" || char == "e" || char == "i" || char == "o" || char == "u") {
     alert("It is a Vowel");
@@ -49,3 +49,4 @@ if (time >= 0 && time < 1200) {
 } else {
     alert("Good night!");
 }
+*/

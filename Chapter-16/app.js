@@ -1,4 +1,4 @@
-// Chapter 16 - Q1
+/* Chapter 16 - Q1
 function counting(start, end) {
     for (var i = start; i <= end; i++) {
         document.write(i + "<br>");
@@ -54,3 +54,4 @@ function longestWord(sentence) {
     return longest;
 }
 document.write("Longest word is: " + longestWord("Web Development Tutorial") + "<br>");
+*/

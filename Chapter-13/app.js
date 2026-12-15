@@ -1,4 +1,4 @@
-// Chapter 13 - Q1
+/* Chapter 13 - Q1
 var num = prompt("Enter a positive number");
 document.write("Number: " + num + "<br>");
 document.write("Round off: " + Math.round(num) + "<br>");
@@ -35,3 +35,4 @@ document.write("Random number between 1 and 100: " + randomNum + "<br><br>");
 // Q7 - Weight
 var weight = prompt("Enter your weight");
 document.write("The weight of user is " + weight + " kilograms <br>");
+*/

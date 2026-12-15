@@ -1,4 +1,4 @@
-// Chapter 10 - Q1
+/* Chapter 10 - Q1
 var cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];
 document.write("Cities list: " + cities + "<br><br>");
 
@@ -33,3 +33,4 @@ document.write("Out: " + devices2.pop() + "<br>");
 document.write("Out: " + devices2.pop() + "<br>");
 document.write("Out: " + devices2.pop() + "<br>");
 document.write("Out: " + devices2.pop() + "<br>");
+*/

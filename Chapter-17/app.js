@@ -1,4 +1,4 @@
-// Chapter 17 - Q1
+/* Chapter 17 - Q1
 function showAlert() {
     alert("Hello! You clicked the button");
 }
@@ -12,3 +12,4 @@ function buyMobile() {
 function imageClick() {
     alert("You clicked the image");
 }
+*/

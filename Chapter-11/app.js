@@ -1,4 +1,4 @@
-// Chapter 11 - Q1
+/* Chapter 11 - Q1
 for (var i = 1; i <= 10; i++) {
     document.write(i + "<br>");
 }
@@ -49,3 +49,4 @@ document.write("Odd: <br>");
 for (var i = 1; i <= 19; i = i + 2) {
     document.write(i + ", ");
 }
+*/

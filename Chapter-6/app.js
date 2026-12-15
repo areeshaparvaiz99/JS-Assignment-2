@@ -1,4 +1,4 @@
-// Chapter 6 - Q1
+/* Chapter 6 - Q1
 var a = 10;
 document.write("Result: <br>");
 document.write("The value of a is: " + a + "<br>");
@@ -31,3 +31,4 @@ document.write(tableNum + " x 2 = " + (tableNum * 2) + "<br>");
 document.write(tableNum + " x 3 = " + (tableNum * 3) + "<br>");
 document.write(tableNum + " x 4 = " + (tableNum * 4) + "<br>");
 document.write(tableNum + " x 5 = " + (tableNum * 5) + "<br>");
+*/

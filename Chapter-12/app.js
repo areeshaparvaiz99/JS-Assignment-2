@@ -1,4 +1,4 @@
-// Chapter 12 - Q1
+/* Chapter 12 - Q1
 var firstName = prompt("Enter first name");
 var lastName = prompt("Enter last name");
 var fullName = firstName + " " + lastName;
@@ -39,3 +39,4 @@ document.write(newMessage + "<br><br>");
 var userInput = prompt("Enter any word");
 document.write("User input: " + userInput + "<br>");
 document.write("Upper case: " + userInput.toUpperCase() + "<br>");
+*/

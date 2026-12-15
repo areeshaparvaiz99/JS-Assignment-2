@@ -1,4 +1,4 @@
-// Chapter 20 - Final
+/* Chapter 20 - Final
 function checkResult() {
     var name = document.getElementById("name").value;
     var marks = Number(document.getElementById("marks").value);
@@ -9,3 +9,4 @@ function checkResult() {
         document.getElementById("show").innerHTML = "Sorry " + name + "! Tum Fail Ho. Marks: " + marks;
     }
 }
+*/

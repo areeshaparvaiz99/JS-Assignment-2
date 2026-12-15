@@ -1,4 +1,4 @@
-// Chapter 14 - Q1
+/* Chapter 14 - Q1
 var now = new Date();
 document.write(now + "<br><br>");
 
@@ -42,3 +42,4 @@ if (hours < 12) {
 } else {
     alert("Good Evening");
 }
+*/

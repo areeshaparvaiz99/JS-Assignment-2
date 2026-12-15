@@ -1,4 +1,4 @@
-// Chapter 5 - Q1
+/* Chapter 5 - Q1
 var num1 = 3;
 var num2 = 5;
 var sum = num1 + num2;
@@ -38,3 +38,4 @@ document.write("4 x 7 = " + (4 * 7) + "<br>");
 document.write("4 x 8 = " + (4 * 8) + "<br>");
 document.write("4 x 9 = " + (4 * 9) + "<br>");
 document.write("4 x 10 = " + (4 * 10) + "<br>");
+*/

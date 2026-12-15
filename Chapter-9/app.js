@@ -1,4 +1,4 @@
-// Chapter 9 - Q1
+/* Chapter 9 - Q1
 var studentNames = [];
 
 // Q2
@@ -42,3 +42,4 @@ colors.unshift("Pink");
 document.write(colors + "<br>");
 colors.push("Yellow");
 document.write(colors + "<br>");
+*/

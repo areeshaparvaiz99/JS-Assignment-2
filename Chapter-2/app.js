@@ -1,4 +1,4 @@
-// Chapter 2 - Q1
+/* Chapter 2 - Q1
 var username;
 
 // Q2
@@ -34,3 +34,4 @@ document.write("Yah! I can write HTML content through JavaScript");
 // Q9
 var design = "▬▬▬▬▬▬▬▬▬ஜ۩۞۩ஜ▬▬▬▬▬▬▬▬▬";
 alert(design);
+*/

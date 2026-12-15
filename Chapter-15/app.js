@@ -1,4 +1,4 @@
-// Chapter 15 - Q1
+/* Chapter 15 - Q1
 function tellTime() {
     var now = new Date();
     document.write(now + "<br><br>");
@@ -45,3 +45,4 @@ function square(num) {
     return num * num;
 }
 document.write("Square of 5 is: " + square(5) + "<br>");
+*/
